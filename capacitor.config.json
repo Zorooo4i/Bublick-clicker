@@ -1,0 +1,9 @@
+{
+  "appId": "com.bublik.clicker",
+  "appName": "Бублик Кликер",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
